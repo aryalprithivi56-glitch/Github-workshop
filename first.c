@@ -1,6 +1,6 @@
 #include<stdio.h>
 
 int main(){
-     printf("My name is Prithivi");
+     printf("My name is git ");
      return 0;
 }
